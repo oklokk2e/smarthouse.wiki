@@ -15,5 +15,5 @@ IK - https://ali.ski/Iye0TE`<br/>`
 RADIOMODULE 2.4 GHz - http://ali.ski/1YrWL`<br/>`
 BLUETHOOTH - http://ali.ski/3ONkm0`<br/>`
 ## Репозиторий
-Папка Schemes вмещает в себя схемы
+Папка Schemes вмещает в себя схемы`<br/>`
 Папка Libraries вмещает в себя библеотеки
